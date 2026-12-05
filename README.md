@@ -1,0 +1,1 @@
+# Centralized-log-forwarding-using-rsyslog
